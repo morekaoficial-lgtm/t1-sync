@@ -1,0 +1,350 @@
+{
+ "generada": "2026-12-25",
+ "canales": [
+  "Sears (T1)",
+  "Sanborns (T1)"
+ ],
+ "total_productos": 28,
+ "total_skus": 56,
+ "productos": [
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Mikey Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806L",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "DIAMORNEGMIKEY"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Minnie Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806L",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "DIAMORROSMINNIE"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Mario Bros Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806Q",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "DIAMORAZUMARIO",
+    "DIAMORROJMARIO"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Smart Watch i25 ULTRA Max Mario 2 correas",
+   "titulo_actual_shopify": "Smart Watch i25 ULTRA Max 2 Correas",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "SMAMORDEFY201",
+    "SMAMORDEFY202"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Bluetooth V5.3 Mickey BL005",
+   "titulo_actual_shopify": "Audífonos Bluetooth V5.3 Infantiles BL005",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "71544693796573"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Bluetooth V5.3 Mario Bros BL005",
+   "titulo_actual_shopify": "Audífonos Bluetooth V5.3 Infantiles BL005",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "72263552938754",
+    "71544693796573",
+    "72366006865535",
+    "72366005059488"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Tablet Mario Modelo WLP01 4gb Ram, 64 Gb Rom 7\" Android 13",
+   "titulo_actual_shopify": "Tablet Infantil Modelo WLP01 4GB Ram, 64 GB Rom 7\" Android 13",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "72920251999454",
+    "72920253657890",
+    "72920249796959",
+    "72920254977305",
+    "72920258141787"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth My Melody Sanrio Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "73049267890646",
+    "73049265823166"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Stitch Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "70310641460654",
+    "73049584281290"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Minions Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806W",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "73049357241693",
+    "73049354708552"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Kuromi Inalámbrico Plegable",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806Y",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "73049281953829",
+    "73049280201977",
+    "73049284007758"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Diadema Bluetooth Spiderman Inalámbrico Plegable (copia)",
+   "titulo_actual_shopify": "Audífonos de Diadema Bluetooth Infantiles Inalámbricos Plegables AH-806M",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "73049310756583",
+    "73049312064203"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Tablet Kuromi Modelo WLP02 4gb Ram, 64 Gb Rom 7\" Android 13",
+   "titulo_actual_shopify": "Tablet Infantil Modelo WLP02 4GB Ram, 64 GB Rom 7\" Android 13",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "73214356702582",
+    "73214358087670",
+    "73214369816259",
+    "73214359720281",
+    "73214354702683"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Inalámbricos Super Mario Run AH-706Q",
+   "titulo_actual_shopify": "Audífonos Infantiles de Diadema Moreka AH-706Q",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "79314359025713",
+    "79314374780080",
+    "79314362577832"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Inalámbricos K-Pop Demon Hunters AH-706V1",
+   "titulo_actual_shopify": "Audífonos Infantiles de Diadema Moreka AH-706V1",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "79314766107804",
+    "79314771399325",
+    "79314763028205"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Inalámbricos Kuromi AH-706Y",
+   "titulo_actual_shopify": "Audífonos Infantiles de Diadema Moreka AH-706Y",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "79314750437222",
+    "79314743211322",
+    "79314746667328"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Inalámbricos Hello Kitty AH-706D",
+   "titulo_actual_shopify": "Audífonos Infantiles de Diadema Moreka AH-706D",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "79314312782483",
+    "79314316537998"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Audífonos Inalámbricos Stitch AH-706",
+   "titulo_actual_shopify": "Audífonos Infantiles de Diadema Moreka AH-706",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "79314329805529",
+    "79314335403955"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Mini Bocina Bluetooth Portátil FOL FS-S101F Recargable con Correa y Diseño Infantil",
+   "titulo_actual_shopify": "Mini Bocina Bluetooth Portátil FOL FS-S101F Recargable con Correa y Diseño Infantil",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "79287195674331"
+   ]
+  },
+  {
+   "motivo": "Personaje/franquicia sin licencia (PI)",
+   "producto": "Mini Bocina Bluetooth Portátil FOL FS-S101B Recargable con Correa y Diseño Infantil",
+   "titulo_actual_shopify": "Mini Bocina Bluetooth Portátil FOL FS-S101B Recargable con Correa y Diseño Infantil",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "79287228312787"
+   ]
+  },
+  {
+   "motivo": "Producto no permitido: armas de defensa personal (lista oficial T1)",
+   "producto": "Teaser descarga eléctrica paralizador de defensa personal para mujeres diseño lámpara labial",
+   "titulo_actual_shopify": "Teaser descarga eléctrica paralizador de defensa personal para mujeres diseño lámpara labial",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "TEAMORDE1202F"
+   ]
+  },
+  {
+   "motivo": "Marca en lista oficial de marcas prohibidas Sears-Sanborns 2025 (JBL)",
+   "producto": "JBL Partybox Stage 320 Bocina Portátil Bluetooth 240W 18 Horas de reproducción",
+   "titulo_actual_shopify": "JBL Partybox Stage 320 Bocina Portátil Bluetooth 240W 18 Horas de reproducción",
+   "status_shopify": "UNLISTED",
+   "skus": [
+    "74025425952502"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Lentes Inteligentes G-TIDE BV01 Bluetooth 90mAh Protección UV400 control táctil",
+   "titulo_actual_shopify": "Lentes Inteligentes G-TIDE BV01 Bluetooth 90mAh Protección UV400 control táctil",
+   "status_shopify": "UNLISTED",
+   "skus": [
+    "76126401539501",
+    "76126406488516"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Lentes inteligentes traducción automática, asistente de Voz SIRI y Google, manos libres GS-08",
+   "titulo_actual_shopify": "Lentes inteligentes traducción automática, asistente de Voz SIRI y Google, manos libres GS-08",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "76946098044325",
+    "76946096089851"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Lentes Inteligentes Gafas Moreka YJ01 C/ Auriculares Llamadas Bluetooth 5.4",
+   "titulo_actual_shopify": "Lentes Inteligentes Gafas Moreka YJ01 C/ Auriculares Llamadas Bluetooth 5.4",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "78665026446223"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Gafas Auriculares Inalámbricos Büytiti ST-B261 Bluetooth 5.4 Protección UV",
+   "titulo_actual_shopify": "Gafas Auriculares Inalámbricos Büytiti ST-B261 Bluetooth 5.4 Protección UV",
+   "status_shopify": "DRAFT",
+   "skus": [
+    "79105590387597"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Lentes Anti UV con Audífonos Integrados Bluetooth ST-B262",
+   "titulo_actual_shopify": "Lentes Anti UV con Audífonos Integrados Bluetooth ST-B262",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "79280208805069"
+   ]
+  },
+  {
+   "motivo": "Categoría excluida en Sears: Lentes (lentes inteligentes; no publicar hasta que T1 confirme clasificación como Electrónicos)",
+   "producto": "Lentes Inteligentes Maxwear GS-20 Llamadas y Musica Bluetooth",
+   "titulo_actual_shopify": "Lentes Inteligentes Maxwear GS-20 Llamadas y Musica Bluetooth",
+   "status_shopify": "ACTIVE",
+   "skus": [
+    "79693890397057"
+   ]
+  }
+ ],
+ "skus": [
+  "70310641460654",
+  "71544693796573",
+  "72263552938754",
+  "72366005059488",
+  "72366006865535",
+  "72920249796959",
+  "72920251999454",
+  "72920253657890",
+  "72920254977305",
+  "72920258141787",
+  "73049265823166",
+  "73049267890646",
+  "73049280201977",
+  "73049281953829",
+  "73049284007758",
+  "73049310756583",
+  "73049312064203",
+  "73049354708552",
+  "73049357241693",
+  "73049584281290",
+  "73214354702683",
+  "73214356702582",
+  "73214358087670",
+  "73214359720281",
+  "73214369816259",
+  "74025425952502",
+  "76126401539501",
+  "76126406488516",
+  "76946096089851",
+  "76946098044325",
+  "78665026446223",
+  "79105590387597",
+  "79280208805069",
+  "79287195674331",
+  "79287228312787",
+  "79314312782483",
+  "79314316537998",
+  "79314329805529",
+  "79314335403955",
+  "79314359025713",
+  "79314362577832",
+  "79314374780080",
+  "79314743211322",
+  "79314746667328",
+  "79314750437222",
+  "79314763028205",
+  "79314766107804",
+  "79314771399325",
+  "79693890397057",
+  "DIAMORAZUMARIO",
+  "DIAMORNEGMIKEY",
+  "DIAMORROJMARIO",
+  "DIAMORROSMINNIE",
+  "SMAMORDEFY201",
+  "SMAMORDEFY202",
+  "TEAMORDE1202F"
+ ]
+}
